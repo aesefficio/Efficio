@@ -14,7 +14,27 @@ prism {
         author("YourName")
     }
 
-    // Multi-loader: shared common + fabric + forge
+    // Legacy Forge 1.12.2 (RetroFuturaGradle)
+    version("1.12.2") {
+        legacyForge {
+            mcVersion = "1.12.2"
+            forgeVersion = "14.23.5.2847"
+            mappingChannel = "stable"
+            mappingVersion = "39"
+            username = "Developer"
+        }
+    }
+
+    // Forge 1.16.5 (ForgeGradle 6, MCP mappings)
+    version("1.16.5") {
+        forge16 {
+            loaderVersion = "36.2.42"
+            loaderVersionRange = "[36,)"
+            mappings("snapshot", "20210309-1.16.5")
+        }
+    }
+
+    // Multi-loader: shared common + Fabric + Forge
     version("1.20.1") {
         fabric {
             loaderVersion = "0.18.6"
@@ -26,7 +46,7 @@ prism {
         }
     }
 
-    // Multi-loader: neoforge + lexforge (MinecraftForge via ForgeGradle 7)
+    // Multi-loader: NeoForge + LexForge (MinecraftForge via ForgeGradle 7)
     version("1.21.1") {
         neoforge {
             loaderVersion = "21.1.222"
@@ -38,22 +58,11 @@ prism {
         }
     }
 
-    // Single-loader: just fabric
+    // Single-loader: just Fabric
     version("26.1") {
         fabric {
             loaderVersion = "0.18.6"
             fabricApi("0.145.2+26.1.1")
-        }
-    }
-
-    // Legacy Forge 1.12.2
-    version("1.12.2") {
-        legacyForge {
-            mcVersion = "1.12.2"
-            forgeVersion = "14.23.5.2847"
-            mappingChannel = "stable"
-            mappingVersion = "39"
-            username = "Developer"
         }
     }
 }

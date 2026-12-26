@@ -16,11 +16,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.19.2\\runs\\client",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -40,11 +40,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.19.2\\runs\\data",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -64,11 +64,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.19.2\\runs\\server",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.19.2\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -88,11 +88,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.20.1\\runs\\client",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -112,11 +112,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.20.1\\runs\\data",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -136,11 +136,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.20.1\\runs\\server",
       "env": {
-        "MOD_CLASSES": "efficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
+        "MOD_CLASSES": "efficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.20.1\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -160,7 +160,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.21.1\\runs\\client",
       "env": {},
@@ -182,7 +182,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.21.1\\runs\\data",
       "env": {},
@@ -204,7 +204,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003defficio_core%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
+        "-Dfml.modFolders\u003defficio%%C:\\Users\\a0ax\\AesEfficioCore\\versions\\1.21.1\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\versions\\1.21.1\\runs\\server",
       "env": {},

@@ -1,15 +1,15 @@
-package com.example.mymod;
+package com.efficio.core;
 
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class MyMod261 implements ModInitializer {
-    public static final String MOD_ID = "mymod";
+    public static final String MOD_ID = "efficio";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     @Override
     public void onInitialize() {
-        LOGGER.info("Hello from My Mod on 26.1!");
+        LOGGER.info("Efficio initialized for Fabric 26.1");
     }
 }

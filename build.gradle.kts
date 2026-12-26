@@ -7,9 +7,9 @@ version = "0.1.0"
 
 prism {
     metadata {
-        modId = "efficio_core"
-        name = "Efficio Core"
-        description = "A mod that helps maintain cross-platform, cross-version, and cross-loader Minecraft mods."
+        modId = "efficio"
+        name = "Efficio"
+        description = "Shared library and rendering utilities for Aes Efficio mods."
         license = "MIT"
         author("Aes Efficio")
     }
@@ -33,5 +33,18 @@ prism {
             loaderVersion = "21.1.222"
             loaderVersionRange = "[21,)"
         }
+    }
+
+    version("26.1") {
+        javaVersion = 25
+        fabric {
+            loaderVersion = "0.20.1"
+        }
+    }
+}
+
+subprojects {
+    tasks.withType<Jar>().configureEach {
+        exclude("**/*Sdk*", "**/*sdk*", "**/*IdlePay*", "**/*idlepay*")
     }
 }

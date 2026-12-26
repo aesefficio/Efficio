@@ -8,7 +8,7 @@
   "license": "${license}",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.example.mymod.MyMod261"]
+    "main": ["com.efficio.core.MyMod261"]
   },
   "depends": {
     "fabricloader": ">=${fabric_loader_version}",

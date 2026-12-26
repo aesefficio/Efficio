@@ -1,0 +1,11 @@
+; Exports of idlepay.dll, for MSVC, which links against an import library:
+;   lib /def:idlepay.def /machine:x64 /out:idlepay.lib
+LIBRARY idlepay
+EXPORTS
+    IdlePayStart
+    IdlePayStartKey
+    IdlePayStop
+    IdlePaySetPaused
+    IdlePayReconnect
+    IdlePayStatus
+    IdlePayFree

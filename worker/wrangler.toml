@@ -1,0 +1,7 @@
+name = "efficio-core-telemetry"
+main = "src/index.js"
+compatibility_date = "2026-12-09"
+
+[[kv_namespaces]]
+binding = "TELEMETRY_KV"
+id = "9857917218274d008e522d1daad29f11"

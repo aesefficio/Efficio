@@ -1,74 +1,67 @@
-# Prism Mod Template
+# Efficio Core
 
-A multi-version Minecraft mod template powered by [Prism](https://github.com/Leclowndu93150/Prism).
+Efficio Core is a mod that helps maintain cross-platform, cross-version, and cross-loader Minecraft mods for Aes Efficio projects.
 
-## Versions included
+## Targets
 
-| Minecraft | Mode | Loaders | Backend |
-|-----------|------|---------|---------|
-| 1.12.2 | Single-loader | Forge | RetroFuturaGradle (MCP) |
-| 1.16.5 | Single-loader | Forge | ForgeGradle 6 (MCP) |
-| 1.20.1 | Multi-loader | Fabric + Forge | Loom + moddev-gradle |
-| 1.21.1 | Multi-loader | NeoForge + Forge | moddev-gradle + ForgeGradle 7 |
-| 26.1 | Single-loader | Fabric | Loom (unobfuscated) |
+| Minecraft | Loader |
+|---|---|
+| 1.19.2 | Forge |
+| 1.20.1 | Forge |
+| 1.21.1 | NeoForge |
 
-This covers every loader backend Prism supports. Delete the versions you don't need, or add your own.
+## Limited telemetry
 
-## Setup
+Efficio Core sends an anonymous heartbeat every five minutes to:
 
-1. Click "Use this template" on GitHub
-2. Clone your new repository
-3. Open in IntelliJ IDEA
-4. Wait for Gradle sync to complete
-5. Start coding
+`https://efficio-core-telemetry.lev-s-cloudflare.workers.dev/api/heartbeat`
 
-## Project structure
+Only these values are sent:
 
-```
-versions/
-  1.12.2/                      single-loader (Forge, legacy)
-    src/main/java/
-    src/main/resources/
-  1.16.5/                      single-loader (Forge, ForgeGradle 6)
-    src/main/java/
-    src/main/resources/
-  1.20.1/                      multi-loader
-    common/src/main/java/      shared code (vanilla MC)
-    fabric/src/main/java/      Fabric-specific
-    forge/src/main/java/       Forge-specific
-  1.21.1/                      multi-loader
-    common/src/main/java/      shared code
-    neoforge/src/main/java/    NeoForge-specific
-    lexforge/src/main/java/    Forge (FG7)-specific
-  26.1/                        single-loader (Fabric)
-    src/main/java/
-    src/main/resources/
+- Random persistent anonymous UUID
+- Minecraft version
+- Modloader
+- Presence of `interiors`, `bellsandwhistles`, and `dynamicvillage`
+
+No usernames, IP-derived identifiers, OS details, world names, or server addresses are included in the mod payload.
+
+Disable telemetry with:
+
+```text
+-Defficio.core.telemetry=false
 ```
 
-## Building
+Or set `EFFICIO_CORE_TELEMETRY=false`.
 
-```bash
-./gradlew build                    # build everything
-./gradlew :1.20.1:fabric:build     # multi-loader target
-./gradlew :1.16.5:build            # single-loader target
-./gradlew :1.16.5:runClient        # run single-loader
+Override the endpoint with:
+
+```text
+-Defficio.core.telemetry.endpoint=https://your-worker.example/api/heartbeat
 ```
 
-## Loader reference
+Or set `EFFICIO_CORE_TELEMETRY_ENDPOINT`.
 
-| DSL block | Loader | Versions |
-|-----------|--------|----------|
-| `fabric { }` | Fabric (Loom) | all |
-| `forge { }` | Forge (moddev-gradle) | 1.20.2+ |
-| `neoforge { }` | NeoForge (moddev-gradle) | 1.20.2+ |
-| `lexForge { }` | Forge (ForgeGradle 7) | 1.17.1 – 1.20.1 |
-| `forge16 { }` | Forge (ForgeGradle 6, MCP) | 1.16.5 |
-| `legacyForge { }` | Forge (RetroFuturaGradle, MCP) | 1.7.10, 1.12.2 |
+Telemetry statistics:
 
-## Configuration
+- `https://efficio-core-telemetry.lev-s-cloudflare.workers.dev/api/stats`
 
-Edit `build.gradle.kts` to change mod metadata, loader versions, and dependencies. See the [Prism documentation](https://prism.leclowndu93150.dev) for the full DSL reference.
+## Desktop SDK providers
 
-## License
+The registry includes EarnFM FleetShare, IdlePay, and Honeygain as opt-in provider adapters. Official SDK artifacts and credentials must be supplied explicitly; no provider is started automatically.
 
-MIT
+## Build
+
+Use JDK 21:
+
+```bat
+cd C:\Users\a0ax\AesEfficioCore
+.\gradlew.bat build
+```
+
+JARs are written to:
+
+- `versions/1.19.2/build/libs`
+- `versions/1.20.1/build/libs`
+- `versions/1.21.1/build/libs`
+
+The Cloudflare Worker source is in `worker/`.

@@ -1,11 +1,4 @@
 package com.example.mymod.forge;
 
-import com.example.mymod.MyMod;
-import net.minecraftforge.fml.common.Mod;
-
-@Mod(MyMod.MOD_ID)
-public class MyModForge {
-    public MyModForge() {
-        MyMod.init();
-    }
-}
+// Obsolete Prism template entrypoint. Initialization is in com.aesefficio.core.AesEfficioCore.
+final class TemplatePlaceholder {}

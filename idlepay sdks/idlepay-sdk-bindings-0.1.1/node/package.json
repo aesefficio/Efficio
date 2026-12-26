@@ -1,0 +1,14 @@
+{
+  "name": "@idlepay/sdk",
+  "version": "0.0.0",
+  "description": "IdlePay SDK: with the user's consent, share this device's own connection and earn per online hour",
+  "main": "index.js",
+  "license": "SEE LICENSE IN https://idlepay.io/terms",
+  "homepage": "https://idlepay.io/docs/sdk",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "koffi": "^2.9.0"
+  }
+}

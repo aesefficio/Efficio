@@ -1,0 +1,20 @@
+package com.aesefficio.core;
+
+import net.neoforged.fml.common.Mod;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+@Mod(EfficioCore.MOD_ID)
+public final class EfficioCore {
+    public static final String MOD_ID = "efficio_core";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    public EfficioCore() {
+        LOGGER.info("Efficio Core initialized on {} ({})", Platform.current(), Platform.current().architecture());
+    }
+}
+
+final class ObsoleteAesEfficioCoreTemplatePlaceholder {}
+
+@Mod("efficio_core")
+final class LegacyEfficioCoreTemplate {}

@@ -13,38 +13,13 @@ pluginManagement {
 
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "0.9.0"
-    id("dev.prism.settings") version "+"
+    id("dev.prism.settings") version "0.3.2"
 }
 
-rootProject.name = "my-mod"
+rootProject.name = "aesefficio-core"
 
 prism {
-    // Legacy Forge on 1.12.2 (RetroFuturaGradle, MCP mappings)
-    version("1.12.2") {
-        legacyForge()
-    }
-
-    // Forge on 1.16.5 (ForgeGradle 6, MCP mappings)
-    version("1.16.5") {
-        forge16()
-    }
-
-    // Multi-loader: shared common + Fabric + Forge (moddev-gradle)
-    version("1.20.1") {
-        common()
-        fabric()
-        forge()
-    }
-
-    // Multi-loader: shared common + NeoForge + LexForge (ForgeGradle 7)
-    version("1.21.1") {
-        common()
-        neoforge()
-        lexForge()
-    }
-
-    // Single-loader: Fabric on an unobfuscated version
-    version("26.1") {
-        fabric()
-    }
+    version("1.19.2") { forge() }
+    version("1.20.1") { forge() }
+    version("1.21.1") { neoforge() }
 }

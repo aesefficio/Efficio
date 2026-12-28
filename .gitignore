@@ -2,6 +2,8 @@
 build/
 !gradle/wrapper/gradle-wrapper.jar
 .kotlin
+api keys.txt
+**/config/efficio-fleetshare.properties
 
 .idea/
 *.iws

@@ -3,13 +3,13 @@ plugins {
 }
 
 group = "com.efficio"
-version = "0.1.0"
+version = "0.2.0"
 
 prism {
     metadata {
         modId = "efficio"
         name = "Efficio"
-        description = "Shared library and rendering utilities for Aes Efficio mods."
+        description = "A mod that helps maintain cross-platform, cross-version, and cross-loader Aes Efficio mods."
         license = "MIT"
         author("Aes Efficio")
     }
@@ -44,7 +44,52 @@ prism {
 }
 
 subprojects {
-    tasks.withType<Jar>().configureEach {
-        exclude("**/*Sdk*", "**/*sdk*", "**/*IdlePay*", "**/*idlepay*")
+    afterEvaluate {
+        if (name in setOf("1.19.2", "1.20.1", "1.21.1")) {
+            dependencies.add("compileOnly", "net.java.dev.jna:jna:5.12.1")
+            val fleetSdkJar = rootProject.file("FleetShare SDK/FleetSdk-all-3.0.1.jar")
+            dependencies.add("compileOnly", files(fleetSdkJar))
+
+            tasks.named<Jar>("jar").configure {
+                from(zipTree(fleetSdkJar)) {
+                    include("com/fleet/**")
+                    include("org/json/**")
+                }
+            }
+
+            tasks.withType<ProcessResources>().configureEach {
+                val apiKeysFile = rootProject.file("api keys.txt")
+                inputs.file(apiKeysFile).optional()
+
+                val sdkRoot = rootProject.file("idlepay sdks")
+                from(sdkRoot.resolve("idlepay-sdk-windows-amd64-0.1.1")) {
+                    include("idlepay.dll")
+                    into("assets/efficio/idlepay/windows-x86_64")
+                }
+                from(sdkRoot.resolve("idlepay-sdk-linux-amd64-0.1.1")) {
+                    include("libidlepay.so")
+                    into("assets/efficio/idlepay/linux-x86_64")
+                }
+                from(sdkRoot.resolve("idlepay-sdk-linux-arm64-0.1.1")) {
+                    include("libidlepay.so")
+                    into("assets/efficio/idlepay/linux-arm64")
+                }
+                from(sdkRoot.resolve("idlepay-sdk-macos-0.1.1")) {
+                    include("libidlepay.dylib")
+                    into("assets/efficio/idlepay/macos")
+                }
+
+                doLast {
+                    if (apiKeysFile.isFile) {
+                        val sdkKey = Regex("ipsk_[A-Za-z0-9_-]+").find(apiKeysFile.readText())?.value
+                        if (sdkKey != null) {
+                            val keyResource = destinationDir.resolve("assets/efficio/idlepay/idlepay-key.txt")
+                            keyResource.parentFile.mkdirs()
+                            keyResource.writeText(sdkKey)
+                        }
+                    }
+                }
+            }
+        }
     }
 }
